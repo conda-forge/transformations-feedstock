@@ -1,5 +1,5 @@
 {% set name = "transformations" %}
-{% set version = "2026.8.8" %}
+{% set version = "2026.12.6" %}
 
 package:
   name: {{ name|lower }}
@@ -7,11 +7,11 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/transformations-{{ version }}.tar.gz
-  sha256: 3cee34be6fbd53ef8767951ee783f61567a6eb7603cec99e97beb29211f58d40
+  sha256: 202d37491277acea6f4b0c9d20afdaa0c3a4d44482af4260a32fd08af5c4884a
 
 build:
   script: {{ PYTHON }} -m pip install . -vv
-  number: 3
+  number: 0
   skip: true  # [py<312]
 
 requirements:
